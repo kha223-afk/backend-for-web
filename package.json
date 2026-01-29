@@ -1,0 +1,21 @@
+{
+  "name": "backend-development",
+  "version": "1.0.0",
+  "description": "My first web backend for job",
+  "keywords": [
+    "web",
+    "chai"
+  ],
+  "license": "ISC",
+  "author": "Md Khalikul Islam",
+  "type": "module",
+  "main": "backend.js",
+  "scripts": {
+    "start": "node backend.js",
+    "dev": "nodemon backend.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
